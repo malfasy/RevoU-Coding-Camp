@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cat Clicker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Animation and custom styles will be added in task 3.1 */
+    </style>
+  </head>
+  <body class="min-h-screen bg-pink-100 flex items-center justify-center font-sans">
+    <main class="flex flex-col items-center justify-center gap-6 p-8">
+      <h1 class="text-4xl font-bold text-pink-600 tracking-wide">Cat Clicker</h1>
+
+      <div id="cat-container" class="cursor-pointer select-none">
+        <div id="cat" class="w-48 h-48 sm:w-64 sm:h-64">
+          <!-- Cute pink cat face SVG illustration -->
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Cute cat character" role="img">
+            <!-- Ears -->
+            <polygon points="30,80 55,20 80,80" fill="#f9a8d4" />
+            <polygon points="120,80 145,20 170,80" fill="#f9a8d4" />
+            <!-- Inner ear -->
+            <polygon points="40,75 55,35 70,75" fill="#fce7f3" />
+            <polygon points="130,75 145,35 160,75" fill="#fce7f3" />
+            <!-- Head -->
+            <ellipse cx="100" cy="115" rx="75" ry="70" fill="#fce7f3" />
+            <!-- Cheek blush -->
+            <ellipse cx="55" cy="130" rx="18" ry="12" fill="#fbcfe8" opacity="0.7" />
+            <ellipse cx="145" cy="130" rx="18" ry="12" fill="#fbcfe8" opacity="0.7" />
+            <!-- Eyes -->
+            <ellipse cx="72" cy="105" rx="14" ry="16" fill="#1e1b4b" />
+            <ellipse cx="128" cy="105" rx="14" ry="16" fill="#1e1b4b" />
+            <!-- Eye shine -->
+            <circle cx="78" cy="99" r="5" fill="white" />
+            <circle cx="134" cy="99" r="5" fill="white" />
+            <!-- Nose -->
+            <ellipse cx="100" cy="128" rx="7" ry="5" fill="#f472b6" />
+            <!-- Mouth -->
+            <path d="M93,133 Q100,142 107,133" stroke="#f472b6" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            <!-- Whiskers left -->
+            <line x1="20" y1="122" x2="88" y2="128" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" />
+            <line x1="20" y1="132" x2="88" y2="132" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" />
+            <line x1="20" y1="142" x2="88" y2="136" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" />
+            <!-- Whiskers right -->
+            <line x1="180" y1="122" x2="112" y2="128" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" />
+            <line x1="180" y1="132" x2="112" y2="132" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" />
+            <line x1="180" y1="142" x2="112" y2="136" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center gap-1">
+        <p class="text-lg font-medium text-pink-400 tracking-wide">Clicks</p>
+        <p id="counter-display" class="text-4xl font-bold text-pink-600">0</p>
+      </div>
+    </main>
+
+    <!-- Fallback audio element (hidden) — will be configured in task 1.4 -->
+    <audio id="meow-audio" hidden></audio>
+
+    <script>
+      // JavaScript modules will be added in tasks 2–5
+    </script>
+  </body>
+</html>
